@@ -4,13 +4,22 @@
 
 Codex 用の小さなブロブフィッシュのペットです。淡いピンクグレーの体、小さな点の目、やわらかく垂れた顔が特徴です。
 
+## プレビュー
+
 ![Blob preview](preview.png)
+
+## 使用例
+
+Blob はデスクトップ右下に小さな相棒として表示されます。
+
+![Blob usage preview](usage-preview.png)
 
 ## ファイル
 
 - `pet.json` - Codex ペットのマニフェスト
 - `spritesheet.webp` - 8 x 9 のアニメーションアトラス、1セル 192 x 208 px
 - `preview.png` - 見本画像
+- `usage-preview.png` - Blob を使用している様子のスクリーンショット
 
 ## インストール
 
@@ -39,3 +48,7 @@ spritesheet.webp
   "spritesheetPath": "spritesheet.webp"
 }
 ```
+
+## ライセンス
+
+MIT License です。詳しくは [LICENSE](LICENSE) を参照してください。
